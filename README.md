@@ -1,19 +1,43 @@
-# Secure Task Manager API
+# Secure Task Manager API 🔐
 
-## Features
-- JWT Authentication
-- User-based task management
-- CRUD operations
-- Object-level permissions
+A secure and scalable REST API built using Django and Django REST Framework with JWT authentication. This project allows users to register, authenticate, and manage their own tasks with full CRUD operations.
 
-## Tech Stack
+---
+
+## 🚀 Features
+
+- JWT Authentication (Login / Refresh / Logout)
+- User-based task isolation (each user sees only their own tasks)
+- Create, Read, Update, Delete (CRUD) operations
+- Filtering tasks by completion status
+- Search tasks by title and description
+- Pagination for optimized data handling
+- Object-level permissions (secure access control)
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
 - Django
 - Django REST Framework
 - Simple JWT
+- SQLite (default database)
 
-## API Endpoints
+---
 
-### Auth
+## 🔐 Authentication
+
+This API uses JWT (JSON Web Token) authentication.
+
+### Example Header:
+Authorization: Bearer <access_token>
+
+---
+
+## 📌 API Endpoints
+
+### Authentication
 POST /api/token/
 POST /api/token/refresh/
 
@@ -24,15 +48,33 @@ GET /api/tasks/{id}/
 PUT /api/tasks/{id}/
 DELETE /api/tasks/{id}/
 
-## How to Run
+### Advanced Features
+- Filtering: /api/tasks/?is_completed=true  
+- Search: /api/tasks/?search=keyword  
+- Pagination: /api/tasks/?page=2  
 
-1. Clone repo
-2. Create virtual environment
-3. Install requirements
-4. Run server
+---
 
-## Advanced Features
+## 📦 Setup Instructions
 
-- Filtering: /api/tasks/?is_completed=true
-- Search: /api/tasks/?search=keyword
-- Pagination: /api/tasks/?page=2
+1. Clone repository  
+2. Create virtual environment  
+3. Install dependencies: pip install -r requirements.txt  
+4. Run migrations  
+5. Start server: python manage.py runserver  
+
+---
+
+## 🎯 Purpose
+
+This project was built to practice:
+- REST API development
+- JWT authentication
+- Django permissions system
+- Real-world backend architecture
+
+---
+
+## 📌 Author
+
+Backend Practice Project (Django REST Framework)
